@@ -1,0 +1,169 @@
+:root {
+    --main-color: rgb(254,194,96);
+}
+@font-face {
+    font-family: "Pacifico";
+    src: url(../fonts/Pacifico/Pacifico-Regular.ttf);
+}
+@font-face {
+    font-family: "Righteous";
+    src: url(../fonts/Righteous/Righteous-Regular.ttf);
+}
+@font-face {
+    font-family: "PT Sans Caption";
+    src: url(../fonts/PT_Sans_Caption/PTSansCaption-Regular.ttf);
+}
+@font-face {
+    font-family: "Bree Serif";
+    src: url(../fonts/Bree_Serif/BreeSerif-Regular.ttf);
+}
+.pacifico {
+    font-family: "Pacifico";
+}
+.righteous {
+    font-family: "Righteous";
+}
+.ptS {
+    font-family: "PT Sans Caption";
+}
+.bree {
+    font-family: "Bree Serif"
+}
+.fw-500{
+    font-weight: 500;
+}
+.fw-900 {
+    font-weight: 900;
+}
+.fs-50{
+    font-size: 50px;
+}
+.fs-25{
+    font-size: 25px;
+}
+.fs-21 {
+    font-size: 21px;
+}
+.fs-18 {
+    font-size: 18px;
+}
+.lh-27 {
+    line-height: 27px;
+}
+.lh-60{
+    line-height: 60px;
+}
+.lh-25{
+    line-height: 25px;
+}
+.lh-30{
+    line-height: 30px;
+}
+.h1-color {
+    color: rgb(53, 46, 40);
+}
+body {
+    background-color: rgb(247,236,222);
+}
+section {
+    width: 80%;
+}
+h1 {
+    width: fit-content;
+}
+h1::before {
+    content: "";
+    position: absolute;
+    bottom: 2px;
+    left: 50%;
+    height: 20%;
+    width: 100%;
+    background-color: rgb(254,194,96);
+    transform: translateX(-50%);
+    z-index: -1;
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+    transition: all 0.3s;
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    -ms-transition: all 0.3s;
+    -o-transition: all 0.3s;
+}
+h1:hover::before{
+    height: 35%;
+}
+h4 {
+    border-top: 2px dotted;
+    border-bottom: 0;
+    border-left: 0;
+    border-right: 0;
+    background: linear-gradient(to right, #48a65a, #b1ac4a);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+input {
+    border: 1px solid #f8f9fa;
+    
+    outline: 0;
+}
+input :focus {
+  border-color: #d99c39;
+  outline: 0;
+  box-shadow: 0 0 0 0.25rem #fec26055;
+}
+
+.form-control:focus {
+    border-color: #d99c39;
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem #fec26055;
+}
+button.submit{
+    background-color: #d1512d;
+    
+}
+button.submit:hover{
+    background-color: #a03315;
+}
+.bookmark  {
+    border-top: 2px dotted;
+    border-bottom: 0;
+    border-left: 0;
+    border-right: 0;
+}
+
+.visit {
+    background-color: #9eb23b;
+}
+.visit:hover {
+    background-color: #8a9e23;
+    border-color: #6e8018;
+}
+.delete {
+    background-color: #eb1d36;
+}
+.delete:hover {
+    background-color: #d30820;
+    border-color: #ba081d;
+}
+.circle-orange {
+    color: var(--main-color);
+}
+.circle-red {
+color: #f15f5d;
+}
+.error-modal {
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+.error-box{
+    width: 500px;
+}
+.arrow-clr{
+    color: #bb4120;
+}
